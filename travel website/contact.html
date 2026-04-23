@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="container">
+        <nav>
+          <div class="logo">
+            <img src="./img/logo-light.png" alt="Logo" />
+          </div>
+
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#choose-place">Tours</a></li>
+            <li><a href="#top-destination">Destinations</a></li>
+            <li><a href="Tourbooking.html">Tour Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2>Contact Us</h2>
+          <p>If you have any questions, feel free to message us.</p>
+        </div>
+
+        <!-- ✅ FIXED FORM -->
+        <div
+          id="contact-alert"
+          class="alert alert-success d-none mt-3"
+          role="alert"
+        >
+          Message sent successfully
+        </div>
+        <form id="contact-form" action="#" method="POST">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label>Name</label>
+              <input
+                type="text"
+                name="name"
+                class="form-control"
+                placeholder="Your Name"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label>Email</label>
+              <input
+                type="email"
+                name="email"
+                class="form-control"
+                placeholder="Your Email"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label>Phone</label>
+              <input
+                type="text"
+                name="phone"
+                class="form-control"
+                placeholder="Your Phone"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label>Subject</label>
+              <input
+                type="text"
+                name="subject"
+                class="form-control"
+                placeholder="Subject"
+                required
+              />
+            </div>
+
+            <div class="col-12">
+              <label>Message</label>
+              <textarea
+                name="message"
+                class="form-control"
+                rows="5"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-primary mt-3">
+                Send Message
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="map-section">
+      <div class="container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d6139551.528322523!2d12.712159999999999!3d41.29085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2smm!4v1776783492083!5m2!1sen!2smm"
+          width="100%"
+          height="350"
+          style="border: 0; border-radius: 10px"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="py-3 text-center">
+      <div class="container">
+        <p>&copy; 2026 Travel Website</p>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

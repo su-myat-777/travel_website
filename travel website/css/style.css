@@ -1,0 +1,1289 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+:root {
+  --primary-color: #2095ae;
+  --white-color: #fff;
+  --light-gray-color: #ddd;
+  --blue-color: #0f2454;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  font-size: 16px;
+}
+
+/* =================Utality Classes Start================= */
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+  overflow: hidden;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+}
+
+.heading-normal-txt {
+  font-size: 1rem;
+  letter-spacing: 6px;
+  color: var(--primary-color);
+}
+
+.headings {
+  font-size: 3rem;
+  font-family: "ubuntu";
+  padding-bottom: 2rem;
+  letter-spacing: 2px;
+}
+
+.headings span {
+  color: var(--primary-color);
+}
+
+.secondary-heading {
+  font-size: 2.5rem;
+  font-family: "ubuntu";
+  padding: 1rem 0;
+}
+
+.lead {
+  font-size: 1.1rem;
+  line-height: 2;
+  text-align: justify;
+}
+
+.primary-btn {
+  width: 50%;
+  height: 35px;
+  outline: none;
+  background-color: var(--primary-color);
+  border: none;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  color: var(--white-color);
+  cursor: pointer;
+}
+
+#location-search .primary-btn {
+  width: auto;
+  min-width: 140px;
+  max-width: 160px;
+  padding: 0 1rem;
+}
+/* =================Utality Classes Close================= */
+
+/* =================Header Start================= */
+header {
+  padding: 0.2rem 0;
+  background: var(--primary-color);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+  max-height: 60px;
+  display: flex;
+  align-items: center;
+  transition: all 0.5s ease-in-out;
+}
+
+header.sticky {
+  background: var(--primary-color);
+}
+.logo img {
+  width: 130px;
+  height: 1000px;
+  display: block;
+  object-fit: contain;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 0.5rem;
+  position: relative;
+}
+
+nav ul li a {
+  color: var(--white-color);
+  font-size: 0.9rem;
+}
+
+nav ul li::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: var(--white-color);
+  opacity: 0;
+  transition: all 0.3s ease-in;
+}
+
+nav ul li:hover::before {
+  opacity: 1;
+  width: 100%;
+}
+
+.btn {
+  font-size: 1.3rem;
+  color: var(--white-color);
+  cursor: pointer;
+  display: none;
+}
+/* =================Header Close================= */
+
+/* =================Showcase Start================= */
+main {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.swiper {
+  height: 100vh;
+}
+
+.slide-container {
+  width: 100%;
+}
+
+.slide-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.img-overlay {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: 50%;
+  text-align: center;
+  width: 100%;
+  font-family: "ubuntu";
+  transform: translate(-50%, -50%);
+}
+
+.img-overlay p {
+  font-size: 1rem;
+  letter-spacing: 8px;
+  color: var(--white-color);
+  animation: animate 4s forwards;
+}
+
+.img-overlay h2 {
+  font-size: 3rem;
+  color: var(--white-color);
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  animation: animate 4s forwards;
+  transition: all 0.5s ease-in-out;
+}
+
+.overlay {
+  position: relative;
+}
+
+.overlay::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+@keyframes animate {
+  0% {
+    transform: translateX(-50%);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  70% {
+    opacity: 0.5;
+  }
+  70% {
+    opacity: 1;
+    transform: translateX(-0%);
+  }
+}
+
+.img-overlay h2 span {
+  color: transparent;
+  -webkit-text-stroke: 1px var(--white-color);
+}
+/* =================Showcase Close================= */
+
+/* =================Search Location Start================= */
+#location-search {
+  position: relative;
+  margin-top: -100px;
+  z-index: 1001;
+  overflow: visible;
+}
+
+.form-wrapper {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 0.8rem 2rem;
+  width: 90%;
+  margin: 0 auto;
+  border-radius: 4px;
+  position: relative;
+  z-index: 1002;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.form-control {
+  flex: 1 1 0;
+  width: 100%;
+  min-width: 0;
+  padding: 0 0.8rem;
+  outline: none;
+  appearance: auto;
+  cursor: pointer;
+  font-size: 0.85rem;
+  height: 40px;
+  line-height: 40px;
+  color: #000;
+  border: 1px solid var(--light-gray-color);
+  margin: 0 0.2rem;
+  height: auto;
+  min-height: 20px;
+  border-radius: 2px;
+}
+
+form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 35px;
+  padding: 0 16px;
+  background: var(--primary-color);
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  line-height: 1;
+  transform: translateY(-1px);
+}
+/* =================Search Location Close================= */
+
+/* =================About Start================= */
+
+.about-content-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem; /* more space like design */
+  margin: 5rem 0;
+  align-items: center; /* vertical center */
+}
+
+/* Heading */
+.about-content-wrapper h2 span {
+  color: var(--primary-color);
+  margin-left: 8px; /* space between THE and WORLD */
+}
+
+/* List */
+.about-content-wrapper ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-content-wrapper ul .icons {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem; /* spacing between items */
+}
+
+.about-content-wrapper ul .icons i {
+  width: 35px;
+  height: 35px;
+  background: var(--primary-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white-color);
+  font-size: 0.9rem;
+}
+
+.about-content-wrapper ul p {
+  margin-left: 1rem;
+}
+
+/* Image */
+.agency-right-side .img {
+  position: relative;
+  width: 100%;
+  max-width: 420px; /* smaller like design */
+  margin-left: auto; /* push to right */
+}
+
+.agency-right-side .img img {
+  width: 100%;
+  display: block;
+  position: relative;
+  z-index: 2;
+}
+
+/* 🔥 BLUE BOX FIX (IMPORTANT) */
+.agency-right-side .img::after {
+  content: "";
+  position: absolute;
+  top: -20px; /* move UP */
+  left: -20px; /* move LEFT */
+  width: 100%;
+  height: 100%;
+  background: var(--primary-color);
+  z-index: 1;
+}
+
+/* Hover */
+.agency-right-side .img img:hover {
+  transform: scale(0.97);
+}
+
+/* =================About Close================= */
+/* =================Choose Place Start================= */
+#choose-place {
+  padding: 0.5rem 0 4rem;
+  margin-bottom: 0.2rem; /* Extra gap before the static counter section */
+}
+
+.choose-wrapper {
+  display: grid;
+  /* Adjusting the ratio: 1.6fr for the large image, 1fr for the side image */
+  grid-template-columns: 1.6fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem; /* Space before the 3-column row below */
+}
+
+/* Base style for all image containers in this section */
+.lg-img {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 4px; /* Slight rounding like the screenshot */
+  height: 400px; /* Fixed height so both images are even */
+}
+
+/* Ensuring images fill the container perfectly */
+.lg-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+/* Hover Effect */
+.lg-img:hover img {
+  transform: scale(1.1);
+}
+
+.lg-img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Dark gradient at the bottom so white text is readable */
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, transparent 40%);
+  z-index: 1;
+}
+
+/* Content Positioning */
+.img-content {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 2;
+  color: var(--white-color);
+}
+
+.img-content h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Hidden Content (Icons) */
+.hidden-content {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  opacity: 0; /* Hidden by default */
+  transform: translateY(10px);
+  transition: 0.4s ease;
+}
+
+.lg-img:hover .hidden-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* The Vertical Price Label */
+.price-label {
+  background: var(--primary-color);
+  color: var(--white-color);
+  padding: 5px 15px;
+  position: absolute;
+  top: 0;
+  right: 1.5rem; /* Adjust positioning from right */
+  writing-mode: vertical-rl; /* More modern way to rotate text */
+  text-orientation: mixed;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  z-index: 3;
+}
+
+/* Lower 3-column Grid (France, Greece, Canada) */
+.row-wise-img {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Ensure these are smaller than the top ones */
+.row-wise-img .lg-img {
+  height: 250px;
+}
+
+/* Responsive Fixes */
+@media (max-width: 992px) {
+  .choose-wrapper,
+  .row-wise-img {
+    grid-template-columns: 1fr;
+  }
+  .lg-img {
+    height: 300px;
+  }
+}
+/* =================Choose Place Close================= */
+
+/* =================Static Counter Start================= */
+#static-counter {
+  padding: 3rem 0;
+  background: url("../img/reviewbgimg15.jpg") no-repeat center center/cover;
+  background-attachment: fixed;
+  position: relative;
+  z-index: 4;
+}
+
+#static-counter::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+.static-wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 2rem;
+  text-align: center;
+  height: 100%;
+  padding: 2rem 0;
+}
+
+.static-icons {
+  color: var(--white-color);
+  cursor: pointer;
+}
+
+.static-icons i {
+  font-size: 3rem;
+  padding: 2rem;
+  border-radius: 50%;
+  border: 2px solid var(--primary-color);
+  cursor: pointer;
+}
+
+.numbers {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.static-icons i:hover {
+  background: var(--primary-color);
+  border: none;
+  transform: translateY(-20%);
+}
+/* =================Static Counter Close================= */
+
+/* ================= Top Destination Carousel ================== Start */
+
+#top-destination {
+  padding: 6rem 0;
+}
+.top-destination-wrapper {
+  width: 100%;
+}
+
+.carousel {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  min-height: 420px;
+  max-height: 680px;
+  overflow: hidden;
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel:hover::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.carousel-img-overlay {
+  width: 100%;
+}
+
+.hidden-content-carousel {
+  padding: 0.5rem 2rem;
+  color: var(--white-color);
+  transform: translateY(120%);
+  transition: all 0.5s ease-in-out;
+}
+
+.carousel-img-overlay i {
+  padding-right: 1rem;
+}
+
+.carousel:hover .hidden-content-carousel {
+  transform: translateY(0%);
+}
+
+.carousel:hover {
+  transform: scale(1.2);
+}
+
+/* ================= Top Destination Carousel ================== Close */
+
+/* ================= Video Background Costa ==================== Start */
+#costa-victoria {
+  position: relative;
+  overflow: hidden;
+  min-height: 520px;
+  height: 100vh;
+}
+
+#costa-victoria .video-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#costa-victoria video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#costa-victoria .video-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+#costa-victoria .container {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-content {
+  width: 100%;
+  max-width: 960px;
+  text-align: center;
+  color: var(--white-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.video-content h2 {
+  font-size: 3rem;
+  letter-spacing: 4px;
+  color: var(--white-color);
+  font-family: "ubuntu";
+  margin-bottom: 1rem;
+}
+
+.video-content span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  margin: 0 1rem;
+}
+
+.video-content span i {
+  color: var(--primary-color);
+}
+
+.video-content h2 {
+  font-size: 2.5rem;
+  letter-spacing: 4px;
+  color: var(--white-color);
+  font-family: "ubuntu";
+  margin-bottom: 1rem;
+}
+
+.video-content span {
+  font-size: 1.2rem;
+  margin: 0 1.5rem;
+}
+
+/* ================= Video Background Costa ==================== Close */
+
+/* ================= Travel Countries ==================== Start */
+#travel-countries {
+  padding: 4rem 0 2rem;
+}
+
+.travel-countries-wrapper {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  width: 100%;
+  grid-gap: 2rem;
+}
+
+.countries-content {
+  margin: 2rem;
+}
+
+.countries-content ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem 0;
+}
+
+.countries-content ul li {
+  margin: 1.5rem 0;
+}
+
+.countries-content ul li i {
+  margin: 0rem 0.5rem;
+}
+
+.slider-content-wrapper {
+  overflow: hidden;
+}
+
+/* france */
+.france-content {
+  padding: 8rem 0;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  width: 100%;
+  grid-gap: 2rem;
+}
+/* ================= Travel Countries ==================== Close */
+
+/* ================= Travel Blog =================== Start */
+#travel-blog {
+  background: var(--blue-color);
+  padding: 3.5rem 0 5rem;
+}
+
+.blog h2 {
+  color: var(--light-gray-color);
+}
+
+.blog {
+  position: relative;
+  width: 100%;
+  min-height: 520px;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.blog img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.blog-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65) 15%, transparent 60%);
+}
+
+.blog-img-content {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.75);
+  padding: 1.5rem 1.25rem;
+  color: var(--white-color);
+}
+
+.blog-img-content h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.blog-img-content .lead {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.blog .price-label {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: rgba(0, 0, 0, 0.8);
+  color: var(--white-color);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  z-index: 2;
+  transform: none;
+}
+/* ================= Travel Blog =================== Close */
+
+/* ================= Testimonials =================== Start */
+#testimonials {
+  padding: 6rem 0;
+  width: 100%;
+  background: url("../img/15.jpg") no-repeat center center/cover;
+  background-attachment: fixed;
+}
+
+#testimonials .headings {
+  color: var(--white-color);
+}
+
+.testimonials-wrapper {
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.8);
+  color: var(--white-color);
+  padding: 2rem 6rem;
+}
+
+.testimonials-wrapper i {
+  color: var(--primary-color);
+}
+
+.testimonials-wrapper p {
+  text-align: center;
+}
+
+.test-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.test-img img {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  border: 4px solid rgba(255, 255, 255, 0.85);
+}
+
+.icons {
+  text-align: center;
+}
+
+.guest {
+  font-size: 0.75rem;
+}
+/* ================= Testimonials =================== Close */
+
+/* ================= Footer =================== Start */
+#footer {
+  padding: 3rem 0;
+  background: var(--blue-color);
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid var(--light-gray-color);
+}
+
+.ft-content {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem;
+  color: var(--white-color);
+}
+
+.icon i {
+  padding: 1rem;
+  font-size: 2.5rem;
+  background: var(--primary-color);
+}
+
+.content {
+  padding: 1rem;
+}
+
+.footer-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  align-items: start;
+  padding: 2rem 0;
+  color: var(--white-color);
+  margin: 4rem 0;
+}
+
+.about img {
+  width: 50%;
+  object-fit: cover;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-icons i {
+  background: var(--primary-color);
+  color: var(--white-color);
+  padding: 0.5rem;
+  font-size: 1.3rem;
+  margin: 1rem 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.about .lead {
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+.links ul {
+  list-style-type: none;
+}
+
+.links ul li {
+  margin: 1rem;
+  font-size: 1rem;
+}
+
+.links ul li a {
+  color: var(--white-color);
+}
+
+.subscribe .lead {
+  font-size: 1.1rem;
+  letter-spacing: 1;
+}
+
+form {
+  position: relative;
+}
+
+.subscribe form {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.subscribe input {
+  flex: 1;
+  width: 100%;
+  outline: none;
+  border: 1px solid var(--light-gray-color);
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+}
+
+.subscribe button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: static;
+  margin: 0;
+  padding: 0.75rem 1.5rem;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  background: var(--primary-color);
+  color: var(--white-color);
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.footer {
+  border-top: 1px solid var(--light-gray-color);
+}
+
+.footer p {
+  text-align: center;
+  padding: 1rem 0;
+  color: var(--white-color);
+}
+/* ================= Footer =================== Close */
+
+/* CONTACT SECTION */
+.contact-section {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+/* FORM BOX */
+.contact-section form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* INPUT STYLE */
+.form-control {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* LABEL */
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* BUTTON */
+.btn-primary {
+  padding: 10px 30px;
+  border-radius: 25px;
+}
+
+/* MAP SECTION */
+.map-section {
+  padding: 60px 0;
+  background: #fff;
+}
+
+input,
+textarea {
+  pointer-events: auto !important;
+  opacity: 1 !important;
+  position: relative !important;
+  z-index: 9999 !important;
+}
+
+#footer p {
+  color: var(--light-gray-color);
+  font-size: 0.9rem; /* Makes the copyright text look a bit cleaner */
+  opacity: 0.8; /* Gives it a nice professional, subtle look */
+}
+
+/* ================= Tourbooking ================== */
+
+/* =========================
+   TOUR BOOKING PAGE ONLY
+========================= */
+
+body {
+  background: #f4f7ff;
+}
+
+/* PAGE HEADER */
+.page-header {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("../img/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 90px 0;
+  text-align: center;
+  color: #fff;
+}
+
+.page-title {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* MAIN CONTAINER */
+.content {
+  padding: 70px 0;
+}
+
+/* FORM CARD */
+.tour-booking-form {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 30px;
+  box-shadow: 0 25px 40px rgba(15, 36, 84, 0.08);
+}
+
+/* SECTION TITLE */
+.tour-form-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f2454;
+  margin-bottom: 20px;
+  border-left: 4px solid #ffcb45;
+  padding-left: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* INPUTS */
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+  color: #5a5a5a;
+  font-size: 0.95rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: 1px solid #e9edf5;
+  background: #f7f8fc;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.booking-form-wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.form-section {
+  flex: 1;
+}
+
+.row-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-control:focus {
+  border-color: #0f2454;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(15, 36, 84, 0.08);
+}
+
+/* BUTTON */
+.btn-primary {
+  background: linear-gradient(135deg, #ffcb45, #f2b01e);
+  border: none;
+  padding: 12px 32px;
+  border-radius: 999px;
+  font-weight: 700;
+  color: #0f2454;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(255, 203, 69, 0.3);
+}
+
+/* RIGHT SIDEBAR */
+.widget-primary {
+  background: linear-gradient(180deg, #ffdc78, #f1b208);
+  color: #0f2454;
+  padding: 30px 25px;
+  border-radius: 24px;
+  box-shadow: 0 20px 35px rgba(242, 176, 30, 0.2);
+}
+
+.widget-primary h3 {
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.widget-primary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.widget-primary ul li {
+  margin-bottom: 14px;
+  padding-left: 28px;
+  position: relative;
+  line-height: 1.65;
+}
+
+.widget-primary ul li::before {
+  content: "\f00c";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: #0f2454;
+}
+
+/* FAQ BOX */
+.widget-default {
+  margin-top: 30px;
+  background: linear-gradient(180deg, #6515a1, #390050);
+  padding: 35px 25px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 20px 35px rgba(57, 0, 80, 0.18);
+  color: #fff;
+}
+
+.widget-default h3 {
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.widget-default p {
+  margin-bottom: 22px;
+  color: #f5e3ff;
+  line-height: 1.8;
+}
+
+.widget-default .btn {
+  width: 100%;
+  background: #ffd65a;
+  color: #0f2454;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  padding: 12px 0;
+}
+
+.widget-default .btn:hover {
+  background: #ffdf86;
+}
+
+.widget-default .question-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px dashed rgba(255, 255, 255, 0.45);
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.widget-default .question-icon i {
+  font-size: 2rem;
+  color: #ffd65a;
+}
+
+/* SUCCESS MESSAGE */
+.alert-success {
+  border-radius: 14px;
+}
+
+/* NEWSLETTER */
+.newsletter-wrapper {
+  margin-top: 50px;
+  padding: 60px 0;
+  background-size: cover;
+  background-position: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 30px;
+  }
+
+  .tour-booking-form {
+    padding: 25px;
+  }
+
+  .widget-default,
+  .widget-primary {
+    margin-top: 20px;
+  }
+}
